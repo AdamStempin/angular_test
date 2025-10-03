@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./header.css']
 })
 export class HeaderComponent {
-  description: string = 'Quest Overflow';
+  description: string = 'QUEST OVERFLOW';
 }

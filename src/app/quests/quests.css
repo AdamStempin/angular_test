@@ -1,17 +1,21 @@
 .quest-card {
-    border: 1px solid #ccc;
-    padding: 12px;
-    margin: 8px 0;
-    border-radius: 8px;
-  }
-  
-  .mega {
-    color: red;
-    font-weight: bold;
-  }
-  
-  .super {
-    color: green;
-    font-weight: bold;
-  }
-  
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.mega {
+  color: red;
+  font-weight: bold;
+}
+
+.super {
+  color: green;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+}

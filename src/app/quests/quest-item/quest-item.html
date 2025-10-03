@@ -4,14 +4,22 @@
   XP: {{ quest().xp }}
 
   @if (quest().xp > 100) {
-    <span style="color: orange; font-weight: bold;"> - MEGA XP!</span>
+  <span style="color: orange; font-weight: bold;"> - MEGA XP!</span>
   } @else if (quest().xp > 50) {
-    <span style="color: green; font-weight: bold;"> - SUPER XP!</span>
+  <span style="color: green; font-weight: bold;"> - SUPER XP!</span>
   }
 
   <!-- Floating Action Button pre mazanie -->
-  <button (click)="onDelete()" 
-          style="position: absolute; right: 10px; top: 10px; background:red; height: 30px; width: 30px;">
-    
+  <button (click)="onDelete()" style="position: absolute; right: 10px; top: 10px; 
+         background: linear-gradient(145deg, #ff4d4d, #ff1a1a); 
+         height: 35px; width: 35px; border-radius: 50%; 
+         border: none; cursor: pointer; 
+         color: white; font-size: 18px; font-weight: bold;
+         box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+         transition: transform 0.2s, box-shadow 0.2s;">
+    ❌
   </button>
+
+
+
 </li>
