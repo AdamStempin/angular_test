@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
-import { Quests } from './quests/quests'; 
+import { Quests } from './quests/quests';
+import { HeaderComponent } from "src/header/header"; 
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [Quests],
+  imports: [Quests, HeaderComponent],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })

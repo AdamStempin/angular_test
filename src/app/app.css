@@ -10,3 +10,52 @@ header {
 .content {
   padding: var(--content-padding);
 }
+.quest-toggle-container {
+  display: flex;
+  justify-content: center; /* vycentruje horizontálne */
+  align-items: center;     /* voliteľné - ak chceš aj vertikálne stred */
+  margin: 1.5rem 0;        /* odstup hore a dole */
+}
+
+.quest-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(59, 130, 246, 0.3);
+}
+
+.quest-toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(59, 130, 246, 0.4);
+  background: linear-gradient(135deg, #4338ca, #2563eb);
+}
+
+.quest-toggle-btn:active {
+  transform: scale(0.96);
+}
+
+.quest-toggle-btn .icon {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.quest-toggle-btn:hover .icon {
+  transform: rotate(10deg);
+}
+
+.quest-toggle-btn.small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+}

@@ -10,9 +10,9 @@ export interface Quest {
 @Injectable({
   providedIn: 'root'
 })
-export class QuestsService {
+export class QuestsService  {
   constructor() {
-    console.log('Service instance created.');
+    console.log('Service  created.');
   }
 
   private questsSignal = signal<Quest[]>([
