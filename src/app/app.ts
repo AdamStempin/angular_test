@@ -1,15 +1,17 @@
 import { Component } from '@angular/core';
-import { HeaderComponent } from '../header/header';
-import { RouterOutlet } from '@angular/router';
-import { Quests } from './quests/quests';
-imports: [HeaderComponent, Quests, RouterOutlet]
-
+import { Quests } from './quests/quests'; 
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [HeaderComponent, Quests, RouterOutlet],
+  imports: [Quests],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })
-export class AppComponent { }
+export class App {
+  showQuests = true; 
+
+  toggleQuests() {
+    this.showQuests = !this.showQuests;
+  }
+}

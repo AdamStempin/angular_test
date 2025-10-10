@@ -1,6 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, OnInit, OnDestroy } from '@angular/core';
 import { QuestItem } from './quest-item/quest-item';
-import { Quest,QuestsService } from './quests.service';
+import { QuestsService } from './quests.service';
 
 @Component({
   selector: 'app-quests',
@@ -9,8 +9,7 @@ import { Quest,QuestsService } from './quests.service';
   templateUrl: './quests.html',
   styleUrls: ['./quests.css']
 })
-export class Quests {
-
+export class Quests implements OnInit, OnDestroy {
   constructor(private questsService: QuestsService) {}
 
   quests = this.questsService.getQuests();
@@ -21,5 +20,13 @@ export class Quests {
 
   deleteQuest(id: number) {
     this.questsService.deleteQuest(id);
+  }
+
+  ngOnInit() {
+    console.log('Quests component initialized.');
+  }
+
+  ngOnDestroy() {
+    console.log('Quests component destroyed.');
   }
 }
