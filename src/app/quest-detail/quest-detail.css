@@ -1,0 +1,21 @@
+.quest-detail {
+    text-align: center;
+    max-width: 600px;
+    margin: 2rem auto;
+  }
+  
+  .quest-image {
+    max-width: 400px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+  
+  button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  

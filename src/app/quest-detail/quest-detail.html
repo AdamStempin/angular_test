@@ -1,0 +1,13 @@
+<div *ngIf="quest; else notFound" class="quest-detail">
+    <h2>{{ quest.name }}</h2>
+    <img [src]="quest.imageUrl" alt="{{ quest.name }}" class="quest-image" />
+    <p>{{ quest.description }}</p>
+    <p><strong>Reward:</strong> {{ quest.reward }}</p>
+    <p><strong>Difficulty:</strong> {{ quest.difficulty }}</p>
+    <button (click)="goBack()">← Back to quests</button>
+  </div>
+  
+  <ng-template #notFound>
+    <p>Quest not found.</p>
+  </ng-template>
+  

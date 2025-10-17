@@ -1,4 +1,5 @@
 import { Injectable, signal } from '@angular/core';
+import { Quests } from './quests';
 
 export interface Quest {
   id: number;

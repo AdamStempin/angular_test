@@ -2,6 +2,7 @@ import { Component, OnInit, OnDestroy } from '@angular/core';
 import { QuestItem } from './quest-item/quest-item';
 import { QuestsService } from './quests.service';
 
+
 @Component({
   selector: 'app-quests',
   standalone: true,
@@ -29,4 +30,14 @@ export class Quests implements OnInit, OnDestroy {
   ngOnDestroy() {
     console.log('Quests component destroyed.');
   }
-}
+}  
+  export interface Quest {
+    id: number;
+    name: string;
+    description: string;
+    reward: string;
+    imageUrl?: string;
+    difficulty?: 'Easy' | 'Medium' | 'Hard';
+  }
+  
+
