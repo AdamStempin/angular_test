@@ -1,0 +1,37 @@
+
+
+
+
+
+<div class="player-detail-wrapper">
+  <button class="back-btn" (click)="goBack()">← Späť na hráčov</button>
+
+  <div *ngIf="player; else notFound" class="player-detail">
+    <h2 class="player-name">{{ player.nickname }}</h2>
+
+    <div class="meta">
+      <span><strong>Level:</strong> {{ player.level }}</span>
+      <span style="margin-left: 12px;"><strong>Clan ID:</strong> {{ player.clanId ?? 'Žiadny' }}</span>
+    </div>
+
+    <section class="quests">
+      <h3>Quests ({{ getPlayerQuests().length }})</h3>
+      <ul>
+        <li *ngFor="let quest of getPlayerQuests()">
+          <a [routerLink]="['/quests', quest.id]">{{ quest.title }}</a>
+        </li>
+      </ul>
+    </section>
+
+    <div class="actions">
+      <button class="delete-btn" (click)="playersService.deletePlayer(player.id)">Vymazať hráča</button>
+    </div>
+  </div>
+
+  <ng-template #notFound>
+    <div class="not-found">
+      <p>Hráč nebol nájdený.</p>
+      <button class="back-btn" (click)="goBack()">Späť</button>
+    </div>
+  </ng-template>
+</div>

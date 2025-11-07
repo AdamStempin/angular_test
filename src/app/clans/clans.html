@@ -1,0 +1,15 @@
+<h2>All Clans</h2>
+<button (click)="addClan()">Add Clan</button>
+
+<ul style="list-style: none; padding: 0;">
+  @for (clan of clansSignal(); track clan.id) {
+    <li>
+      <a [routerLink]="['/clans', clan.id]">
+        <h3>{{ clan.name }}</h3>
+        <p>{{ clan.description }}</p>
+        <p><strong>Members:</strong> {{ clan.members.length }}/{{ clan.capacity }}</p>
+      </a>
+      <button (click)="deleteClan(clan.id)">Delete</button>
+    </li>
+  }
+</ul>

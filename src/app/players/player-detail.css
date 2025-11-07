@@ -1,0 +1,27 @@
+.back-button {
+    display: inline-block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+  }
+  
+  p {
+    font-size: 16px;
+    margin: 5px 0;
+  }
+  
+  ul {
+    padding-left: 15px;
+  }
+  
+  li a {
+    text-decoration: none;
+    color: #333;
+  }
+  

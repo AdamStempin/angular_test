@@ -1,11 +1,13 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {  HeaderComponent } from '../header/header';
+import { HeaderComponent } from '../header/header';
+import { PlayerList } from "./players/player-list.component";
+import { PlayerDetailComponent } from "./players/player-detail.component";
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, HeaderComponent],
+  imports: [RouterOutlet, HeaderComponent, PlayerList, PlayerDetailComponent],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })

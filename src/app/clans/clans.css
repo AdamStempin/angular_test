@@ -1,0 +1,7 @@
+.add { background:linear-gradient(90deg,#4facfe,#00f2fe); color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; }
+.clan-list { list-style:none; padding:0; }
+.clan-row { display:flex; justify-content:space-between; align-items:center; padding:10px; border-bottom:1px solid #eee; }
+.clan-link { font-weight:600; text-decoration:none; color:#222; }
+.meta { color:#666; font-size:0.9rem; }
+.delete { background:transparent; color:#c22; border:1px solid #fbb; padding:6px 10px; border-radius:6px; cursor:pointer; }
+.empty { text-align:center; color:#888; padding:20px; }

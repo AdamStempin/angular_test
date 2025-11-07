@@ -1,0 +1,16 @@
+<a routerLink="/Clans" class="back-button">← Back to clans</a>
+
+<div *ngIf="clan">
+  <h2>{{ clan.name }}</h2>
+  <p>{{ clan.description }}</p>
+  <p><strong>Capacity:</strong> {{ clan.capacity }}</p>
+
+  <h3>Members</h3>
+  <ul>
+    @for (player of clan.members; track player.id) {
+      <li>
+        <a [routerLink]="['/players', player.id]">{{ player.nickname }}</a>
+      </li>
+    }
+  </ul>
+</div>

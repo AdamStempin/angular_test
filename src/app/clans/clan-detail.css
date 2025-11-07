@@ -1,0 +1,5 @@
+.back { display:inline-block; margin-bottom:10px; color:#007bff; text-decoration:none; }
+.clan-detail { background:#fff; padding:20px; border-radius:10px; box-shadow:0 6px 12px rgba(0,0,0,0.06); max-width:720px; }
+.small { margin-left:8px; padding:4px 8px; border-radius:6px; background:#eee; border:none; cursor:pointer; }
+.delete { background:#d33; color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; }
+.notfound { color:#666; font-style:italic; }

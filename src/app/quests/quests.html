@@ -1,24 +1,47 @@
 <h2>Available Quests</h2>
-<button (click)="addQuest()" style="margin-bottom: 15px; margin-left: 800px; 
-               padding: 10px 50px; border-radius: 25px; border: none; cursor: pointer; 
-               background: linear-gradient(90deg, #4facfe, #00f2fe); 
-               color: white; font-size: 16px; font-weight: bold; 
-               box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
-               transition: transform 0.2s, box-shadow 0.2s;">
-    Pridať nový quest
+
+<!-- Výpis aktuálneho počtu questov -->
+<p style="font-size: 18px; font-weight: 500; margin-bottom: 10px;">
+  Aktuálny počet questov: <strong>{{ questCount() }}</strong>
+</p>
+
+<!-- Tlačidlo na pridanie nového questu -->
+<button 
+  (click)="addQuest()" 
+  style="
+    margin-bottom: 15px; 
+    margin-left: 800px; 
+    padding: 10px 50px; 
+    border-radius: 25px; 
+    border: none; 
+    cursor: pointer; 
+    background: linear-gradient(90deg, #4facfe, #00f2fe); 
+    color: white; 
+    font-size: 16px; 
+    font-weight: bold; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2); 
+    transition: transform 0.2s, box-shadow 0.2s;
+  "
+  onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 10px rgba(0,0,0,0.3)';"
+  onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 6px rgba(0,0,0,0.2)';"
+>
+  Pridať nový quest
 </button>
 
-
+<!-- Zoznam questov -->
 <ul style="list-style: none; padding: 0;">
-  @for (quest of quests; track quest.id; let i = $index ) {
+  @for (quest of quests(); track quest.id; let i = $index) {
     <li class="quest-item">
-      <!-- <a [routerLink]="[quest.id]">
-        <h3>{{ quest.title }}</h3>
-        <p>{{ quest.description }}</p>
-        <p><strong>XP:</strong> {{ quest.xp }}</p>
-        
-      </a> -->
-      <app-quest-item [quest]="quest" [index]="i" (delete)="deleteQuest($event)" [routerLink]="[quest.id]"></app-quest-item>
+      <app-quest-item 
+        [quest]="quest" 
+        [index]="i" 
+        (delete)="deleteQuest($event)" 
+        [routerLink]="[quest.id]">
+      </app-quest-item>
+    </li>
+  } @empty {
+    <li style="text-align: center; font-style: italic; color: gray;">
+      Žiadne questy dostupné.
     </li>
   }
 </ul>

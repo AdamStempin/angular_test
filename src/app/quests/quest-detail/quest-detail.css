@@ -18,3 +18,68 @@ button {
   border-radius: 5px;
   cursor: pointer;
 }
+.quest-detail {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px 35px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.quest-detail h2 {
+  color: #333;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.quest-detail p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.back-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+}
+
+.not-found {
+  text-align: center;
+  margin-top: 60px;
+  color: gray;
+  font-style: italic;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007bff;
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

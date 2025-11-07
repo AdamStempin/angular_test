@@ -1,8 +1,7 @@
-import { Component, OnInit, OnDestroy } from '@angular/core';
+import { Component, OnInit, OnDestroy, computed } from '@angular/core';
 import { QuestItem } from './quest-item/quest-item';
 import { QuestsService } from './quests.service';
 import { RouterModule } from "@angular/router";
-
 
 @Component({
   selector: 'app-quests',
@@ -12,9 +11,11 @@ import { RouterModule } from "@angular/router";
   styleUrls: ['./quests.css']
 })
 export class Quests implements OnInit, OnDestroy {
-  constructor(private questsService: QuestsService) {}
 
-  quests = this.questsService.getQuests();
+  quests = this.questsService.getQuests(); // signal
+  questCount = computed(() => this.quests().length); // počet questov
+
+  constructor(private questsService: QuestsService) {}
 
   addQuest() {
     this.questsService.addQuest();
@@ -31,14 +32,4 @@ export class Quests implements OnInit, OnDestroy {
   ngOnDestroy() {
     console.log('Quests component destroyed.');
   }
-}  
-  export interface Quest {
-    id: number;
-    name: string;
-    description: string;
-    reward: string;
-    imageUrl?: string;
-    difficulty?: 'Easy' | 'Medium' | 'Hard';
-  }
-  
-
+}

@@ -1,0 +1,17 @@
+<h2>All Players ({{ players().length }})</h2>
+
+<button (click)="addPlayer()" class="add-btn">Add Player</button>
+
+<ul class="players-list">
+  @for (player of players(); track player.id) {
+    <li class="player-item">
+      <a [routerLink]="['/players', player.id]">
+        <h3>{{ player.nickname }}</h3>
+        <p>Level: {{ player.level }}</p>
+        <p>Clan ID: {{ player.clanId ?? 'No clan' }}</p>
+        <p>Quests: {{ player.questIds.length }}</p>
+      </a>
+      <button (click)="deletePlayer(player.id)" class="delete-btn">Delete</button>
+    </li>
+  }
+</ul>

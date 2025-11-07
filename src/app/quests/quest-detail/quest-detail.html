@@ -1,7 +1,15 @@
-<div class="quest-detail">
+<div  *ngIf="quest; else notFound" class="quest-detail">
     <h2>{{ quest.title }}</h2>
-
     <p>{{ quest.description }}</p>
     <p><strong>XP:</strong> {{ quest.xp }}</p>
-
-</div>
+  
+    <a routerLink="/quests" class="back-button">← Späť na zoznam</a>
+  </div>
+  
+  <ng-template #notFound>
+    <div class="not-found">
+      <p>Tento quest neexistuje alebo bol odstránený.</p>
+      <a routerLink="/quests" class="back-link">Späť na zoznam questov</a>
+    </div>
+  </ng-template>
+  

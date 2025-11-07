@@ -1,0 +1,12 @@
+<h2>Players</h2>
+
+<a routerLink="/players/add" class="add-btn">+ Add Player</a>
+
+<ul>
+  <li *ngFor="let p of players()">
+    <img *ngIf="p.avatarUrl" [src]="p.avatarUrl" width="40" height="40">
+    <strong>{{ p.nickname }}</strong> — Level {{ p.level }}
+    <a [routerLink]="['/players', p.id]">Detail</a>
+    <button (click)="deletePlayer(p.id)">Delete</button>
+  </li>
+</ul>
