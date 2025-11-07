@@ -20,3 +20,57 @@ h1 {
 }
 
 
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 12px 50px;
+  color: #000000;
+  border-bottom: 2px solid black; /* tenká sivá čiara pod headerom */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* logo + text vedľa seba */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 55px;
+  width: auto;
+  filter: brightness(0); /* zvýrazní čierne logo */
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #000000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 17px;
+  transition: color 0.2s ease, border-bottom 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #555555;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #000000;
+  padding-bottom: 4px;
+}

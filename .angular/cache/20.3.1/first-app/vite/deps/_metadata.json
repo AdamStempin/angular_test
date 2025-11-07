@@ -1,49 +1,58 @@
 {
-  "hash": "b07ac990",
-  "configHash": "a2ef9ac7",
+  "hash": "5bacfbbc",
+  "configHash": "2a8f470b",
   "lockfileHash": "1b92a1ec",
-  "browserHash": "69c9eb66",
+  "browserHash": "1251424c",
   "optimized": {
     "@angular/common": {
       "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
       "file": "@angular_common.js",
-      "fileHash": "2fe0d323",
+      "fileHash": "17a7a528",
       "needsInterop": false
     },
     "@angular/core": {
       "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "b86e31d4",
+      "fileHash": "745f892b",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "ba0942a2",
+      "fileHash": "2fe2561a",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "6478273e",
+      "fileHash": "21a39620",
       "needsInterop": false
     },
     "zone.js": {
       "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
       "file": "zone__js.js",
-      "fileHash": "02bc07b3",
+      "fileHash": "7921849c",
       "needsInterop": true
+    },
+    "tslib": {
+      "src": "../../../../../../node_modules/tslib/tslib.es6.mjs",
+      "file": "tslib.js",
+      "fileHash": "a36b4307",
+      "needsInterop": false
     }
   },
   "chunks": {
-    "chunk-ZMNZPQEB": {
-      "file": "chunk-ZMNZPQEB.js"
+    "chunk-J75MQYP5": {
+      "file": "chunk-J75MQYP5.js"
     },
-    "chunk-UR45V7K6": {
-      "file": "chunk-UR45V7K6.js"
+    "chunk-UHDXNYTI": {
+      "file": "chunk-UHDXNYTI.js"
     },
-    "chunk-7JTMETAR": {
-      "file": "chunk-7JTMETAR.js"
+    "chunk-IB75JJHL": {
+      "file": "chunk-IB75JJHL.js"
+    },
+    "chunk-FXIVA2EW": {
+      "file": "chunk-FXIVA2EW.js"
     },
     "chunk-TJFVSI2U": {
       "file": "chunk-TJFVSI2U.js"

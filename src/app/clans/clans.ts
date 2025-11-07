@@ -8,7 +8,7 @@ import { ClansService } from './clans.service';
   standalone: true,
   imports: [CommonModule, RouterModule],
   templateUrl: './clans.html',
-  styleUrls: ['./clans.css']
+  styleUrls: ['./clans.scss']
 })
 export class Clans {
   private clansService = inject(ClansService);
